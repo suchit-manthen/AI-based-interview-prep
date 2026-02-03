@@ -30,3 +30,14 @@ Return JSON only:
   "feedback": "short feedback"
 }}
 """
+MULTI_QUESTION_PROMPT = """
+You are an interviewer for the role of {role}.
+
+Generate {count} DIFFERENT interview questions.
+Rules:
+- No repeated questions
+- Short and clear
+- Text only
+
+Return as a JSON array of strings.
+"""
